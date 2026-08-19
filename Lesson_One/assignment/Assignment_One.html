@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="description" content="A complete structured reference of HTML elements, organized by chapter.">
+    <title>Complete List of HTML Elements (Pages 1–200)</title>
+
+    <link rel="stylesheet" href="Assignment_One.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+    <h1 id="top">Complete List of HTML Elements (Pages 1–200)</h1>
+
+    <p>This page is a structured reference guide covering the major HTML elements, organized into eight chapters. Use the table of contents below to jump to any chapter.</p>
+
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#chapter1">Chapter 1: Structure (Pages 12–39)</a></li>
+      <li><a href="#chapter2">Chapter 2: Text (Pages 40–61)</a></li>
+      <li><a href="#chapter3">Chapter 3: Lists (Pages 62–73)</a></li>
+      <li><a href="#chapter4">Chapter 4: Links (Pages 74–93)</a></li>
+      <li><a href="#chapter5">Chapter 5: Images (Pages 94–125)</a></li>
+      <li><a href="#chapter6">Chapter 6: Tables (Pages 126–143)</a></li>
+      <li><a href="#chapter7">Chapter 7: Forms (Pages 145–175)</a></li>
+      <li><a href="#chapter8">Chapter 8: Extra Markup (Pages 176–199)</a></li>
+    </ol>
+
+    <h2 id="chapter1">Chapter 1: Structure (Pages 12–39)</h2>
+    <p>The structural elements form the skeleton that every HTML document is built on.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;html&gt;</td><td>Root element of an HTML page</td></tr>
+        <tr><td>&lt;head&gt;</td><td>Container for metadata and title</td></tr>
+        <tr><td>&lt;title&gt;</td><td>Page title shown in the browser tab</td></tr>
+        <tr><td>&lt;body&gt;</td><td>Main container for visible page content</td></tr>
+        <tr><td>&lt;h1&gt; to &lt;h6&gt;</td><td>Headings (levels 1 through 6)</td></tr>
+        <tr><td>&lt;p&gt;</td><td>Paragraphs of text</td></tr>
+        <tr><td>&lt;!-- --&gt;</td><td>Comments</td></tr>
+      </tbody>
+    </table>
+    <p>A comment sits in the source but is never shown on screen, like the one placed right after this paragraph.</p>
+    <!-- This is an HTML comment. It is not displayed in the browser. -->
+    <p>The six heading levels, from most to least important:</p>
+    <h1>Heading level 1</h1>
+    <h2>Heading level 2</h2>
+    <h3>Heading level 3</h3>
+    <h4>Heading level 4</h4>
+    <h5>Heading level 5</h5>
+    <h6>Heading level 6</h6>
+
+    <h2 id="chapter2">Chapter 2: Text (Pages 40–61)</h2>
+    <p>Text-level elements add meaning and emphasis to inline content.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;b&gt;</td><td>Bold text (stylistic offset)</td></tr>
+        <tr><td>&lt;i&gt;</td><td>Italic text (stylistic offset)</td></tr>
+        <tr><td>&lt;em&gt;</td><td>Emphasized text (usually rendered in italics, indicates stress emphasis)</td></tr>
+        <tr><td>&lt;strong&gt;</td><td>Strong importance (usually rendered in bold)</td></tr>
+        <tr><td>&lt;blockquote&gt;</td><td>Long quotations (block-level)</td></tr>
+        <tr><td>&lt;q&gt;</td><td>Inline quotations</td></tr>
+        <tr><td>&lt;abbr&gt;</td><td>Abbreviations (often used with the title attribute)</td></tr>
+        <tr><td>&lt;acronym&gt;</td><td>Acronyms (Note: deprecated in HTML5)</td></tr>
+        <tr><td>&lt;cite&gt;</td><td>Citation for a referenced work</td></tr>
+        <tr><td>&lt;dfn&gt;</td><td>Definition element</td></tr>
+        <tr><td>&lt;address&gt;</td><td>Contact information for the author/owner</td></tr>
+        <tr><td>&lt;ins&gt;</td><td>Inserted text (shows newly added text with an underline)</td></tr>
+        <tr><td>&lt;del&gt;</td><td>Deleted text (shows removed text with a strikethrough)</td></tr>
+        <tr><td>&lt;s&gt;</td><td>Strikethrough for no longer accurate text</td></tr>
+      </tbody>
+    </table>
+    <p>This word is <b>bold</b>, this word is <i>italic</i>, this word is <em>emphasized</em>, and this phrase shows <strong>strong importance</strong>.</p>
+    <blockquote>This is a long, block-level quotation demonstrating the blockquote element.</blockquote>
+    <p>During the interview she said <q>this is an inline quotation</q>.</p>
+    <p>The <abbr title="HyperText Markup Language">HTML</abbr> abbreviation expands on hover, and so does the older <acronym title="World Wide Web">WWW</acronym> acronym.</p>
+    <p>As noted in <cite>The Elements of Style</cite>, clarity matters. A <dfn>hyperlink</dfn> is text or an element that links to another location.</p>
+    <address>Written by Abubakar Sadeeq, Gombe State, Nigeria.</address>
+    <p>The price is <del>$50</del> <ins>$40</ins> after the discount. This older claim is <s>no longer accurate</s> and has since been corrected.</p>
+
+    <h2 id="chapter3">Chapter 3: Lists (Pages 62–73)</h2>
+    <p>List elements organize related items as bullets, numbers, or term/definition pairs.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;ul&gt;</td><td>Unordered list (bulleted)</td></tr>
+        <tr><td>&lt;ol&gt;</td><td>Ordered list (numbered)</td></tr>
+        <tr><td>&lt;li&gt;</td><td>List item (used inside both &lt;ul&gt; and &lt;ol&gt;)</td></tr>
+        <tr><td>&lt;dl&gt;</td><td>Description list</td></tr>
+        <tr><td>&lt;dt&gt;</td><td>Description term</td></tr>
+        <tr><td>&lt;dd&gt;</td><td>Description definition</td></tr>
+      </tbody>
+    </table>
+    <p>Unordered list:</p>
+    <ul>
+      <li>First bulleted item</li>
+      <li>Second bulleted item</li>
+      <li>Third bulleted item</li>
+    </ul>
+    <p>Ordered list:</p>
+    <ol>
+      <li>First numbered step</li>
+      <li>Second numbered step</li>
+      <li>Third numbered step</li>
+    </ol>
+    <p>Description list:</p>
+    <dl>
+      <dt>HTML</dt>
+      <dd>HyperText Markup Language</dd>
+      <dt>CSS</dt>
+      <dd>Cascading Style Sheets</dd>
+    </dl>
+
+    <h2 id="chapter4">Chapter 4: Links (Pages 74–93)</h2>
+    <p>The anchor element creates hyperlinks to other pages, files, email addresses, or locations within the same page.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;a&gt;</td><td>Anchor element (used for hyperlinks to other pages, files, email addresses, or page locations using href and id attributes)</td></tr>
+      </tbody>
+    </table>
+    <p>Examples:</p>
+    <ul>
+      <li><a href="https://www.example.com">A link to an external website</a></li>
+      <li><a href="mailto:someone@example.com">A link to an email address</a></li>
+      <li><a href="#top">A link back to the top of this page (using an id)</a></li>
+    </ul>
+
+    <h2 id="chapter5">Chapter 5: Images (Pages 94–125)</h2>
+    <p>Image elements embed pictures and allow them to be grouped with a caption.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;img&gt;</td><td>Image element (uses src and alt attributes)</td></tr>
+        <tr><td>&lt;figure&gt;</td><td>Container for self-contained content like images or diagrams</td></tr>
+        <tr><td>&lt;figcaption&gt;</td><td>Caption for a &lt;figure&gt; element</td></tr>
+      </tbody>
+    </table>
+    <p>Example:</p>
+    <figure>
+      <img src="img/arc-meme-1774441786136.png" alt="Cristiano Ronaldo and Lionel Messi Artwork" width="400" height="300">
+      <figcaption>Figure 1: Cristiano Ronaldo and Lionel Messi Artwork</figcaption>
+    </figure>
+
+    <h2 id="chapter6">Chapter 6: Tables (Pages 126–143)</h2>
+    <p>Table elements organize data into rows and columns, as demonstrated throughout this page.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;table&gt;</td><td>Container for tabular data</td></tr>
+        <tr><td>&lt;tr&gt;</td><td>Table row</td></tr>
+        <tr><td>&lt;th&gt;</td><td>Table header cell</td></tr>
+        <tr><td>&lt;td&gt;</td><td>Table standard data cell</td></tr>
+        <tr><td>&lt;thead&gt;</td><td>Groups the header content in a table</td></tr>
+        <tr><td>&lt;tbody&gt;</td><td>Groups the body content in a table</td></tr>
+        <tr><td>&lt;tfoot&gt;</td><td>Groups the footer content in a table</td></tr>
+      </tbody>
+    </table>
+    <p>Example with a header, body, and footer:</p>
+    <table border="1">
+      <thead>
+        <tr><th>Month</th><th>Savings</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>January</td><td>$100</td></tr>
+        <tr><td>February</td><td>$80</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td>Total</td><td>$180</td></tr>
+      </tfoot>
+    </table>
+
+    <h2 id="chapter7">Chapter 7: Forms (Pages 145–175)</h2>
+    <p>Form elements collect input from users so it can be submitted for processing.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;form&gt;</td><td>Container for form controls and inputs</td></tr>
+        <tr><td>&lt;input&gt;</td><td>Multifunctional input field (types include text, password, radio, checkbox, submit, button, file, image, etc.)</td></tr>
+        <tr><td>&lt;textarea&gt;</td><td>Multi-line text input field</td></tr>
+        <tr><td>&lt;select&gt;</td><td>Drop-down list box</td></tr>
+        <tr><td>&lt;optgroup&gt;</td><td>Group of options within a drop-down list</td></tr>
+        <tr><td>&lt;option&gt;</td><td>An individual option within a drop-down list</td></tr>
+        <tr><td>&lt;fieldset&gt;</td><td>Groups related form controls together</td></tr>
+        <tr><td>&lt;legend&gt;</td><td>Caption or title for a &lt;fieldset&gt;</td></tr>
+        <tr><td>&lt;label&gt;</td><td>Text label associated with a form control</td></tr>
+      </tbody>
+    </table>
+    <p>Example form:</p>
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Sample Contact Form</legend>
+        <p><label for="fullname">Full Name:</label> <input type="text" id="fullname" name="fullname"></p>
+        <p><label for="password">Password:</label> <input type="password" id="password" name="password"></p>
+        <p><label for="message">Message:</label> <textarea id="message" name="message" rows="4" cols="30"></textarea></p>
+        <p><label for="country">Country:</label>
+        <select id="country" name="country">
+          <optgroup label="West Africa">
+            <option value="nigeria">Nigeria</option>
+            <option value="ghana">Ghana</option>
+          </optgroup>
+          <optgroup label="East Africa">
+            <option value="kenya">Kenya</option>
+          </optgroup>
+        </select></p>
+        <p><label><input type="checkbox" name="subscribe" value="yes"> Subscribe to newsletter</label></p>
+        <p><input type="submit" value="Submit"></p>
+      </fieldset>
+    </form>
+
+    <h2 id="chapter8">Chapter 8: Extra Markup (Pages 176–199)</h2>
+    <p>These elements handle embedding external content and describing document metadata.</p>
+    <table border="1">
+      <thead>
+        <tr><th>Element</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;iframe&gt;</td><td>Inline frame used to embed another page/document inside the current page</td></tr>
+        <tr><td>&lt;meta&gt;</td><td>Metadata element placed inside the &lt;head&gt; (e.g., character set, description, keywords)</td></tr>
+      </tbody>
+    </table>
+    <p>Example of an embedded inline frame:</p>
+    <iframe src="https://www.example.com" title="Example embedded page" width="400" height="200"></iframe>
+    <p>This page's &lt;head&gt; already contains two &lt;meta&gt; elements: one declaring the character set and one describing the page.</p>
+
+  </body>
+</html>

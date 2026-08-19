@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assigment</title>
+</head>
+<body>
+    <h1>List of the HTML Tags in the Book</h1>
+    <p>this list contains all the HTML tags in the book from page 1 - 200</p>
+
+    <h2>table content (1-200)</h2>
+    <ol>
+        <li>Chapter 1 - Introduction and the Structure of HTML (12- 39)</li>
+        <li>Chapter 2 - Text (40 - 61)</li>
+        <li>Chapter 3 - Lists (60 - 73)</li>
+        <li>Chapter 4 - Links (74 - 93)</li>
+        <li>Chapter 5 - Images (94 - 125)</li>
+        <li>Chapter 6 - Tables (126 - 143)</li>
+        <li>Chapter 7 - Form (145 -175)</li>
+        <li>Chapter 8 - The extra Markup (176 - 199)</li>
+    </ol>
+
+    <p><b>lorem ipsum dolor sit amet</b></p>
+
+    <i><em>Below is the List of the headings in the book: 1 - 6 headings</em></i>
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <h2>List of the tags with descriptions and special operations</h2>
+    <u>
+        <li><strong>THE is a strong element that makes text bold</strong></li>
+        <li><p><em>blockquote is a block element that indents text and is used for quotations</em></p></li>
+        <li><blockquote>this is a blockquote that deals with the long quotation</blockquote></li>
+        <li><q>this is a quote: it is inline quotation</q></li>
+        <li><abbr title="Hope Compassion Mercy Foundation">HCMF</abbr> is a human capital managers foundation</li>
+        <li><cite>This is a citation element in which you reference a source </cite></li>
+        <li><dfn>Definition term where you define a new term</dfn></li>
+        <li><address>123 Pantami, Gombe State, Nigeria</address></li>
+        <li><ins>This is an inserted text: newly added text</ins></li>
+        <li><del>This is a deleted text: removed text, that indicate the text in the section is deleted</del></li>
+        <li><s>This is a strikethrough text, similar to <del>deleted</del> text</s></li>
+    </u>
+
+    <br>
+
+    <h2 id="chapter2">Chapter 2: Text (Pages 40–61)</h2>
+<p>Text-level elements add meaning and emphasis to inline content.</p>
+<table border="1">
+<thead>
+<tr><th>Element</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td>&lt;b&gt;</td><td>Bold text (stylistic offset)</td></tr>
+<tr><td>&lt;i&gt;</td><td>Italic text (stylistic offset)</td></tr>
+<tr><td>&lt;em&gt;</td><td>Emphasized text (usually rendered in italics, indicates stress emphasis)</td></tr>
+<tr><td>&lt;strong&gt;</td><td>Strong importance (usually rendered in bold)</td></tr>
+<tr><td>&lt;blockquote&gt;</td><td>Long quotations (block-level)</td></tr>
+<tr><td>&lt;q&gt;</td><td>Inline quotations</td></tr>
+<tr><td>&lt;abbr&gt;</td><td>Abbreviations (often used with the title attribute)</td></tr>
+<tr><td>&lt;acronym&gt;</td><td>Acronyms (Note: deprecated in HTML5)</td></tr>
+<tr><td>&lt;cite&gt;</td><td>Citation for a referenced work</td></tr>
+<tr><td>&lt;dfn&gt;</td><td>Definition element</td></tr>
+<tr><td>&lt;address&gt;</td><td>Contact information for the author/owner</td></tr>
+<tr><td>&lt;ins&gt;</td><td>Inserted text (shows newly added text with an underline)</td></tr>
+<tr><td>&lt;del&gt;</td><td>Deleted text (shows removed text with a strikethrough)</td></tr>
+<tr><td>&lt;s&gt;</td><td>Strikethrough for no longer accurate text</td></tr>
+</tbody>
+</table>
+
+<optgroup>
+    <option value="option1">Option 1</option>
+    <option value="option2">Option 2</option>
+    <option value="option3">Option 3</option>
+    <option value="option4">Option 4</option>
+    <option value="option5">Option 5</option>
+    <option value="option6">Option 6</option>
+</optgroup>
+
+<fieldset>
+    <legend>Personal Information</legend>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br><br>
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age"><br><br>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob"><br><br>
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+        <option value="usa">USA</option>
+        <option value="canada">Canada</option>
+        <option value="uk">UK</option>
+        <option value="australia">Australia</option>
+    </select><br><br>
+</fieldset>
+
+<p>Example of an embedded inline frame:</p>
+<iframe src="https://www.example.com" title="Example embedded page" width="400" height="200"></iframe>
+<p>This page's &lt;head&gt; already contains two &lt;meta&gt; elements: one declaring the character set and one describing the page.</p>
+<h2> Sign up form</h2>
+<p>Below is a simple form that collects user information:</p>
+<table>
+    <td>
+        <form action="">
+            <tr>
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" id="name" name="name"><br><br></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" id="email" name="email"><br><br></td>
+            </tr>
+            <tr>
+                <td><label for="age">Age:</label></td>
+                <td><input type="number" id="age" name="age"><br><br></td>
+            </tr>
+            <tr>
+                <td><label for="dob">Date of Birth:</label></td>
+                <td><input type="date" id="dob" name="dob"><br><br></td>
+            </tr>
+            <tr>
+                <td><label for="country">Country:</label></td>
+                <td>
+                    <select id="country" name="country">
+                        <option value="usa">USA</option>
+                        <option value="canada">Canada</option>
+                        <option value="uk">UK</option>
+                        <option value="australia">Australia</option>
+                    </select><br><br>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="gender">Gender:</label></td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="message">Message:</label></td>
+                <td><textarea id="message" name="message"></textarea><br><br></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password:</label></td>
+                <td><input type="password" id="password" name="password"><br><br></td>
+            </tr>
+            <tr>
+                <td><label for="confirm_password">Confirm Password:</label></td>
+                <td><input type="password" id="confirm_password" name="confirm_password"><br><br></td>
+            </tr>
+
+            <tr>
+                <td><label for="file">Upload File:</label></td>
+                <td><input type="file" id="file" name="file"><br><br></td>
+            </tr>
+            <tr>
+                <td><img src="img/arc-meme-1774441786136.png" height="200" width="200" alt="Cristiano and Lionel Messi Image"></td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Submit"></td>
+            </tr>
+        </form>
+    </td>
+</table>
+</body>
+</html>
